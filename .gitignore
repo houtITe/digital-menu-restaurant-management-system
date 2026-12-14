@@ -87,3 +87,13 @@ Thumbs.db
 ehthumbs.db
 Desktop.ini
 $RECYCLE.BIN/
+
+
+
+
+
+
+
+
+# Local debug logs
+**/build_error.txt
